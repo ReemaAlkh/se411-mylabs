@@ -1,2 +1,6 @@
-# se411-mylabs
-this is a repository for my solutions to se411 labs
+# Introduction
+This is a reposity for my solution to se411 lab
+# chapters
+
+## chapter 01:Git
+the first chapter is an introduction to git
